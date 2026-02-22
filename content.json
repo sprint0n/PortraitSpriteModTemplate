@@ -1,0 +1,30 @@
+{
+  "Format": "2.0.0",
+
+  "Changes": [
+    {
+      "Action": "EditImage",
+      "Target": "Portraits/Abigail",
+      "FromFile": "assets/portraits/Abigail.png"
+      //"Action": "EditImage" tells the game that you're editing the image
+      //"Target": "Portraits/Abigail" tells the game you're editing abigails portraits
+      //"FromFile": "assets/portraits/Abigail.png" tells you to look in this internal mod path of assets/potraits/abigail, and use that picture for the editImage, you need to repeat this for every single NPC internal name PLUS the winter variants if you have winter art
+      //Trail each log with a comma, each log has to be within the changes [] and inside of its own personal {}
+    },
+    {
+      "Action": "EditImage",
+      "Target": "Characters/Abigail",
+      "FromFile": "assets/sprites/Abigail.png"
+
+      //Logic flows the exact same, with minor differences:
+      //Internal path for sprites is 'Characters/name', instead of 'Portraits/name'
+      //Internal path for mod sprites is 'assets/sprites/Abigai.png, not portraits'
+
+      //You just repeat this exact process for every character + their winter variants, put everything into the portraits or sprites folder, if you do winter variants, make the file names 'Abigail_Winter' or something
+
+      //download these mods and open them up if you want references:
+      //https://www.nexusmods.com/stardewvalley/mods/16649?tab=description
+      //https://www.nexusmods.com/stardewvalley/mods/42106
+    }
+  ]
+}

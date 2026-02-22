@@ -1,0 +1,11 @@
+{
+  "Name": "INSERT MOD NAME HERE",
+  "Author": "INSERT USERNAME HERE",
+  "Version": "INSERT VERSION majorUpdate.minorUpdate.bugfix format, ex: 1.0.0 or 1.0.3-alpha",
+  "Description": "INSERT DESCRIPTION HERE",
+  "UniqueID": "INSERT UNIQUE ID HERE, USUALLY authorName.modname (hurst is sprinton.hurst for example)",
+  "UpdateKeys": ["Nexus:numberHere"], // if you do a nexus release, create the modpage first, then paste the number at the end of that page URl in the numberHere spot, that's how smapi knows if ur up to date
+  "ContentPackFor": {
+    "UniqueID": "Pathoschild.ContentPatcher" //tells the mod not to launch unless content patcher is installed
+  }
+}
